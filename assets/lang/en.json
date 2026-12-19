@@ -1,10 +1,10 @@
 {
     "app_name": "Simple ToDo",
     "app_developer": "Osman Koç",
-    "app_website": "www.osmkoc.com",
-    "app_email": "info@osmkoc.com",
+    "app_website": "osmankoc.dev",
+    "app_email": "info@osmankoc.dev",
     "loading": "Loading...",
-    "osmkoccom": "osmkoc.com",
+    "osmkoccom": "osmankoc.dev",
     "header_allTodos": "All ToDos",
     "add_new_item": "Add a new todo item",
     "search": "Search",
