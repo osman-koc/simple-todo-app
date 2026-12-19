@@ -1,0 +1,3 @@
+# CocoaPods spec checksums in Podfile.lock, not secrets
+a0d53c3c67bc54519caaf4bc67ce200879f3f7d2:ios/Podfile.lock:generic-api-key:831
+a0d53c3c67bc54519caaf4bc67ce200879f3f7d2:ios/Podfile.lock:generic-api-key:834
